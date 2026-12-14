@@ -138,7 +138,7 @@ Let’s collaborate on scalable systems, full-stack products, or open-source ide
 > **✨ Core Principle Injected ✨**
 >
 > *“With great power (the ability to code) comes great responsibility (to debug).”*
-> — **Code Philosopher**
+>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:4ECDC4,100:FF6B6B&height=120&section=footer" width="100%" alt="Footer Wave" />
